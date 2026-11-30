@@ -1,2 +1,2 @@
-# Bidegree-5-3-curves
-GitHub repository form my paper "Rigid Isotopy Classification of Real Algebraic Curves of Bidegree (5,3) on Hyperboloid".
+[README.pdf](https://github.com/user-attachments/files/35596813/README.pdf)
+
