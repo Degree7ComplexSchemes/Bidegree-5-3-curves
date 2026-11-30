@@ -82,19 +82,16 @@ Checks the integral elliptic translation, including the frame data and Shioda he
 
 ## Atlas and representative data
 
-### 23. `tcurve_bank.json`
+### 17. `tcurve_bank.json`
 
 Contains 48 base records for the 96 atlas entries. It records the parameter $T$, the patchworking heights and signs, the chart labels, and the prior T-code aliases. The minus entry in each pair is obtained by replacing $y$ with $-y$.
 
-### 24. `plates.tex`
 
-This generated TikZ file draws the 96 patchworking charts. The manuscript loads it with `\input`. Compile the main manuscript to render the atlas. LaTeX reads the drawing commands directly.
-
-### 27. `representatives.json`
+### 18. `representatives.json`
 
 Provides 32 representatives in the companion-degree-three sector. Each record stores $T$, the coefficient signs and exponents, and the expected chamber data. It is the input for the verification driver in item 7 and the interpolation check in item 8.
 
-### 28. `representatives_other.json`
+### 19. `representatives_other.json`
 
 Provides the 16 remaining base representatives as exact coefficient matrices and expected chamber labels. To check these representatives and print their mirror labels, run `python verify_other.py` from the directory containing the script in the full repository.
 
